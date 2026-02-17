@@ -165,7 +165,7 @@ public class InventoryCdcListener {
                 ? node.get(field).asLong() : null;
     }
 
-    private LocalDateTime parseTimestamp(JsonNode node, String field) {
+    private  LocalDateTime parseTimestamp(JsonNode node, String field) {
         if (!node.has(field) || node.get(field).isNull()) {
             return null;
         }
